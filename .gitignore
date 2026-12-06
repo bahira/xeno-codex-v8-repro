@@ -1,0 +1,7 @@
+test_ot
+test_hyp
+test_qubo
+test_schrod
+test_diff
+*.o
+*.exe
